@@ -1,0 +1,22 @@
+.error {
+  color: red;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-element {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 10px;
+}
+
+hr {
+  color: black;
+  height: 1px;
+  width: 90%;
+}
